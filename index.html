@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Not For Valentine</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div class="slideshow">
+            <img id="slideImage" src="images/WhatsApp Image 2026-02-14 at 6.04.01 AM 9.jpeg" alt="slide">
+        </div>
+
+        <div class="loading-info">
+            <span id="counter">1</span>
+            <p id="loadingText">loading...</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent">
+
+        <section class="hero-section">
+            <div class="overlay"></div>
+
+            <div class="date-top">14 . 02 . 2026</div>
+
+            <div class="center-text">
+                <h1>The 14<sup>th</sup> of February</h1>
+            </div>
+
+            <div class="bottom-text">
+                I place no faith in the hollow decree of a single calendar day, for a scheduled romance feels hollow. I believe in the genuine acts of love that happen every day without needing a reason.
+            </div>
+        </section>
+        
+
+        <section class="letter-section">
+            <h2 class="letter-title">Happy Lovers Day</h2>
+
+            <p class="letter-text">
+                Hi babe, glad you made it here. You likely already know that I don‘t particularly like the celebration of <strong>Valentine‘s Day</strong> or <strong>Christmas</strong>, for that matter, as I feel they primarily serve to encourage <strong>consumerism</strong> and strengthen <strong>capitalism</strong>.
+                <br><br>
+                However, the fact that I am sharing this with you shows that I do believe in something: the importance of <strong>displaying love</strong>.
+                <br><br>
+            </p>
+
+        </section>
+
+        <!-- WHY YOU SECTION -->
+
+    <section class="why-you-section">
+
+        <h2 class="why-title">Why You</h2>
+
+        <div class="reasons">
+
+            <div class="reason-card">
+                <h3>Your Heart</h3>
+                <p>
+                    The way you care, the way you love, the way you show up —
+                    it makes everything softer and safer.
+                </p>
+            </div>
+
+            <div class="reason-card">
+                <h3>Your Mind</h3>
+                <p>
+                    The way you think, your depth, your honesty —
+                    you challenge me and inspire me at the same time.
+                </p>
+            </div>
+
+            <div class="reason-card">
+                <h3>Your Presence</h3>
+                <p>
+                    Even in silence, being with you feels like peace.
+                    And I don’t take that for granted.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="now-playing">
+        <p>Now playing: <br>Perfectly Broken</p>
+        <img src="images/perfectly_broken.webp" alt="">
+        <audio id="song" src="music/Banners_-_Perfectly_Broken_CeeNaija.com_.mp3" autoplay loop></audio>
+    </section>
+
+    <!-- FINAL SECTIONS: Secret -> Time Counter -> Yes-or-Yes -->
+<section id="final-sequence">
+
+  <!-- 1. Password Protected Reveal -->
+  <div class="secret-wrap">
+    <div class="secret-card">
+      <h3 class="micro">There’s one more thing…</h3>
+
+      <div class="secret-prompt">
+        <label for="secretInput" class="visibly-hidden">Enter secret</label>
+        <input id="secretInput" type="password" inputmode="text" placeholder="Type her nickname here" autocomplete="off">
+        <button id="unlockBtn" type="button" aria-label="Unlock secret">Unlock</button>
+      </div>
+
+      <p class="secret-hint">Hint: something only you two call her (case insensitive)</p>
+
+      <div id="secretReveal" class="secret-reveal hidden" aria-hidden="true">
+        <div class="secret-message">
+          <h2>You are my <strong>safest place</strong>.</h2>
+          <p class="reveal-sub">No noise. No pretense. Just you and me.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Time With You Counter -->
+  <div id="time-section" class="time-wrap hidden" aria-hidden="true">
+    <div class="time-card">
+      <h3 class="micro">Time with you</h3>
+      <h2 class="time-title">We have been together</h2>
+
+      <div id="timeCounter" class="time-counter" aria-live="polite">
+        <div class="time-item"><span id="days">0</span><small>days</small></div>
+        <div class="time-item"><span id="hours">0</span><small>hours</small></div>
+        <div class="time-item"><span id="minutes">0</span><small>minutes</small></div>
+        <div class="time-item"><span id="seconds">0</span><small>seconds</small></div>
+      </div>
+
+      <p class="time-foot">And I still want more.</p>
+    </div>
+  </div>
+
+  <!-- 3. Yes-or-Yes Finale -->
+  <div id="final-yes" class="yes-wrap hidden" aria-hidden="true">
+    <div class="yes-card">
+      <h2 class="final-question">Will you keep choosing me?</h2>
+
+      <div class="yes-buttons">
+        <button class="yes-btn big" data-choice="yes">Yes 💖</button>
+        <button class="yes-btn big" data-choice="ofcourse">Of course ✨</button>
+      </div>
+
+      <p class="final-note">Pick either one — same ending 😉</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- Canvas overlay for fireworks and hearts (appended to body visually) -->
+<canvas id="celebrationCanvas" class="celebration-canvas" aria-hidden="true"></canvas>
+
+    </div>
+
+    <!-- LETTER SECTION -->
+
+
+    <script src="script.js"></script>
+</body>
+</html>
